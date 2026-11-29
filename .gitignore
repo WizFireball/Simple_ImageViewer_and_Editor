@@ -43,3 +43,14 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+# Custom
+/Installer/
+/redist/
+*.zip
+
+# Platforms not used
+/android/
+/ios/
+/macos/
+/web/
