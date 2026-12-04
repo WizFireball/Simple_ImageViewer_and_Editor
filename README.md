@@ -2,8 +2,9 @@
 
 A fast, minimal desktop image viewer built with Flutter. Pick one photo and browse everything in its folder, zoom in on details, check file info, and make quick non-destructive edits, all from a clean, auto-hiding UI.
 
-## Dowbload 
+## Download the program 
 From releases an exe is provided there
+[Download latest release](https://github.com/WizFireball/Simple_ImageViewer_and_Editor/releases/latest)
 
 
 ## Screenshots
